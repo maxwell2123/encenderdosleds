@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+turn on two LEDs using two push buttons
 
 ## How to test
 
-Explain how to use your project
+Turn on two LEDs using two push-buttons; the inputs of the push-buttons connect to i1 and i2, and the outputs connect to o1 and o2.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+No external hardware is required.
